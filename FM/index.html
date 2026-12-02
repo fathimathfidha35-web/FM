@@ -378,20 +378,156 @@ color:#555;
     position:relative;
     z-index:2;
 }
+#welcomeScreen{
+    position:fixed;
+    inset:0;
+    background:#f7f4ee;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.envelope{
+    width:340px;
+    background:white;
+    padding:60px 30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 20px 50px rgba(0,0,0,.12);
+    position:relative;
+}
+
+.envelope::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    right:0;
+    height:120px;
+    background:#800020;
+    clip-path:polygon(0 0,100% 0,50% 100%);
+}
+
+.seal{
+    width:70px;
+    height:70px;
+    background:#c9a14a;
+    color:white;
+    border-radius:50%;
+    margin:0 auto 40px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+    z-index:2;
+    font-size:28px;
+}
+
+.envelope h1{
+    color:#800020;
+    margin-bottom:10px;
+}
+
+.envelope p{
+    color:#555;
+    margin-bottom:25px;
+}
+
+#openInviteBtn{
+    background:#800020;
+    color:white;
+    border:none;
+    padding:14px 28px;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+}
+.memory-section{
+    text-align:center;
+    padding:80px 20px;
+    background:#fffdf9;
+}
+
+.memory-text{
+    color:#666;
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.memory-photo{
+    width:100%;
+    max-width:500px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.12);
+}
+
+
 
 @media (max-width:768px){
 
     .names{
-        font-size:90px;
+        font-size:60px;
     }
 
+    .person-name{
+        font-size:55px;
+    }
+
+    .couple{
+        font-size:70px;
+    }
+
+    .invite-card{
+        padding:60px 25px;
+    }
+
+    .section-title{
+        font-size:32px;
+    }
+
+    .details{
+        padding:25px;
+    }
+
+    .count-box{
+        width:80px;
+        font-size:24px;
+        padding:15px;
+    }
+
+    .flower-right,
+    .flower-left{
+        width:120px;
+    }
+
+    .couple-corner{
+        width:120px;
+    }
 }
 </style>
 
 </head>
 
 <body>
+    <div id="welcomeScreen">
 
+    <div class="envelope">
+
+        <div class="seal">♥</div>
+
+        <h1>You're Invited</h1>
+
+        <p>M&F</p>
+
+        <button id="openInviteBtn">
+            Tap to Open
+        </button>
+
+    </div>
+
+</div>
+<div id="mainContent" style="display:none;"></div>
 <section class="hero">
 
 <div class="card">
@@ -460,6 +596,8 @@ Fidha
 
 </section>
 
+
+
 <section class="wedding-details">
 
 <h2 class="section-title">
@@ -496,6 +634,23 @@ D/O Sadath & Zeenath
 </div>
 
 </section>
+
+<section class="memory-section">
+
+    <h2 class="section-title">
+        Our Beautiful Beginning
+    </h2>
+
+    <p class="memory-text">
+        Two little worlds, one beautiful destiny.
+    </p>
+
+    <img src="images/childhood.png"
+         alt="Majnas and Fidha childhood photo"
+         class="memory-photo">
+
+</section>
+
 <section class="closing">
 
 <p>
@@ -515,5 +670,9 @@ Majnas ♥ Fidha
     Made with ♥ for Majnas & Fidha
 </footer>
 
+
+<audio id="bgMusic" loop>
+    <source src="images/audio.mp3" type="audio/mpeg">
+</audio>
 </body>
 </html>
