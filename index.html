@@ -30,7 +30,7 @@ color:#800020;
 .hero{
 height:100vh;
 position:relative;
-background-image:url('background.png');
+background-image:url('images/background.png');
 background-size:cover;
 background-position:center;
 
@@ -164,14 +164,14 @@ color:#555;
 }
 
 .invitation{
-    background-image:url('inv.png');
+    background-image:url('images/inv.png');
     background-size:cover;
     background-position:center;
     padding:100px 20px;
 }
 
 .wedding-details{
-    background-image:url('inv.png');
+    background-image:url('images/inv.png');
     background-size:cover;
     background-position:center;
     padding:100px 20px;
@@ -378,6 +378,79 @@ color:#555;
     position:relative;
     z-index:2;
 }
+#welcome-screen{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:#f5f0e8;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.envelope{
+    position:relative;
+    width:500px;
+    height:320px;
+    background:#fff;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(0,0,0,0.15);
+    padding-top:140px;
+}
+
+.envelope::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:0;
+    height:0;
+    border-left:250px solid transparent;
+    border-right:250px solid transparent;
+    border-top:170px solid #800020;
+}
+
+.seal{
+    position:absolute;
+    top:70px;
+    left:50%;
+    transform:translateX(-50%);
+    width:80px;
+    height:80px;
+    background:#d4af37;
+    border-radius:50%;
+    color:white;
+    font-size:35px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:2;
+}
+
+.envelope h1{
+    color:#800020;
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+.envelope p{
+    color:#666;
+    font-style:italic;
+}
+
+.envelope button{
+    margin-top:20px;
+    background:#800020;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:25px;
+    cursor:pointer;
+}
 
 @media (max-width:768px){
 
@@ -395,8 +468,8 @@ color:#555;
 <section class="hero">
 
 <div class="card">
-<img src="flower.png" class="flower-right">
-<img src="flower.png" class="flower-left">
+<img src="images/flower.png" class="flower-right">
+<img src="images/flower.png" class="flower-left">
 <p class="save">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
 
 <h1 class="names">
@@ -448,7 +521,7 @@ Fidha
     </p>
 
 </div>
-    <img src="stckr.png" class="couple-corner">
+    <img src="images/stckr.png" class="couple-corner">
 
     <div class="divider"></div>
 
@@ -514,6 +587,27 @@ Majnas ♥ Fidha
 <footer class="footer">
     Made with ♥ for Majnas & Fidha
 </footer>
+
+
+<div id="welcome-screen">
+
+    <div class="envelope">
+
+        <div class="seal">♥</div>
+
+        <h1>Majnas & Fidha</h1>
+
+
+        <button onclick="openInvitation()">
+            Open Invitation
+        </button>
+
+    </div>
+
+</div>
+<audio id="bgMusic" loop>
+    <source src="images/song.mp3" type="audio/mpeg">
+</audio>
 
 </body>
 </html>
