@@ -34,3 +34,21 @@ const countdown = setInterval(function() {
 '<div class="count-box">'+seconds+'<br><span>Seconds</span></div>';
 
 }, 1000);
+
+const openBtn = document.getElementById('openInviteBtn');
+
+if(openBtn){
+
+    openBtn.addEventListener('click',()=>{
+
+        document.getElementById('welcomeScreen').style.display='none';
+
+        document.getElementById('mainContent').style.display='block';
+
+        const music = document.getElementById('bgMusic');
+
+        music.play();
+
+    });
+
+}
