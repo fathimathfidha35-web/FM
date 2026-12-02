@@ -34,3 +34,8 @@ const countdown = setInterval(function() {
 '<div class="count-box">'+seconds+'<br><span>Seconds</span></div>';
 
 }, 1000);
+
+function openInvitation(){
+    document.getElementById("welcome-screen").style.display = "none";
+    document.getElementById("bgMusic").play();
+}
