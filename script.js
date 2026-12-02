@@ -35,7 +35,3 @@ const countdown = setInterval(function() {
 
 }, 1000);
 
-function openInvitation(){
-    document.getElementById("welcome-screen").style.display = "none";
-    document.getElementById("bgMusic").play();
-}
